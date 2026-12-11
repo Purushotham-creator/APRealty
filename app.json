@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "AP REALTY CRM",
+    "slug": "ap-realty-crm",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#090909",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aprealty.crm"
+    },
+    "android": {
+      "package": "com.aprealty.crm",
+      "adaptiveIcon": {
+        "backgroundColor": "#090909"
+      }
+    },
+    "plugins": [
+      "expo-video"
+    ]
+  }
+}

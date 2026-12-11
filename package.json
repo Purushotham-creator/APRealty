@@ -1,0 +1,42 @@
+{
+  "name": "ap-realty-crm",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "serve": "node server/index.js",
+    "build:web": "expo export --platform web",
+    "test": "node --test leadWorkflow.test.js projectWorkflow.test.js plotDocumentWorkflow.test.js server/auth.test.js server/permissions.test.js server/customer.test.js server/api.test.js"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "connect-pg-simple": "^10.0.0",
+    "expo": "~54.0.0",
+    "expo-contacts": "~15.0.11",
+    "expo-document-picker": "~14.0.8",
+    "expo-file-system": "~19.0.24",
+    "expo-image-picker": "~17.0.11",
+    "expo-status-bar": "~3.0.8",
+    "expo-video": "~3.0.16",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "express-session": "^1.19.0",
+    "helmet": "^9.0.0",
+    "multer": "^2.5.0",
+    "pdfjs-dist": "4.10.38",
+    "pg": "^8.23.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.4",
+    "react-native-web": "^0.21.0",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2"
+  }
+}
